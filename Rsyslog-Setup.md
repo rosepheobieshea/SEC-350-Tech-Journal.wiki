@@ -28,3 +28,15 @@ From the client send a message to the server with: `logger -t test <message>` \
 From the server check for the message with `tail -f /var/log/messages` \
 Output should look similar to this: \
 <img width="940" height="184" alt="{C7D0A743-0A26-4A8D-A593-8E0273A38479}" src="https://github.com/user-attachments/assets/fd5484a5-ee92-440e-9d89-36ba689592bc" />
+
+# Increasing Time Resolution
+By default rsyslog only records seconds. We want to increase this to microseconds and milliseconds at least for better diagnostic and auditing purposes. \
+**Debain-based Systems**
+Here the procedure is very straight-forward, simply comment out the following line under "Global Directives" in `/etc/rsyslog.conf` \
+<img width="515" height="157" alt="{8E103139-C478-4BD5-A3E4-57B781672B30}" src="https://github.com/user-attachments/assets/908e1b88-d395-4fc7-a919-beaca491ca9c" /> \
+Make sure to restart the rsyslog service for the changes to take effect.
+
+**RHEL-based systems**
+Similarly, simply comment out the following line in `/etc/rsyslog.conf/` \
+<img width="513" height="124" alt="{BC4A496F-D5BA-449A-8844-D4449C0E115A}" src="https://github.com/user-attachments/assets/562d1c36-54c7-4b5c-a98b-c9f11283b053" /> \
+Just as always, make sure to restart the rsyslog service for the changes to take effect.
