@@ -1,5 +1,5 @@
-#wk3 (current)
-https://drive.google.com/open?id=1lb8XF7LspXITBcFwywFKp5fRMea9plqg&usp=drive_copy
+# wk3 (current)
+<img width="496" height="644" alt="image" src="https://github.com/user-attachments/assets/80814105-d8e3-42ab-9cd5-ce3df11c1127" />
 
 # wk2 (depreciated)
 [it's getting better i promise](https://docs.google.com/drawings/d/1EGIDulrVy91Zhg3mrBtmCLCP8PP1UvG8_WPeC44RvHc/edit)
