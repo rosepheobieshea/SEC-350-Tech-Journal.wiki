@@ -31,3 +31,6 @@ Normally you can run this command: \
 But when you install with a local package and run other part of the one-liner (after the &&) it won't work completely. As it is, it seems that running the command will add *some parts of the config file* but not complete the whole thing. Instead, you must manually add the agent details to the configuration file in `/var/ossec/etc/ossec.conf`. \
 <img width="567" height="379" alt="image" src="https://github.com/user-attachments/assets/ddf4a406-7721-4175-99d4-3d2a208edfef" /> \
 It should look something like this once you're done. Notice that the fields for 'addresses', and 'enrolment' have been added. If you fail to do this wazuh agent won't start and will give you a very cryptic error in the systemctl logs.
+
+# Removing Agents
+[Check here](https://documentation.wazuh.com/current/user-manual/agent/agent-management/remove-agents/remove.html)
