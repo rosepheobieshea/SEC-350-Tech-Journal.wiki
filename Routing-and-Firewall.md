@@ -1,6 +1,11 @@
 # Vyos Commands
 *Note:* Vyos is a lot like Cisco IOS, where you have to enter a config mode to change settings. Make sure you commit and save any changes you make before exiting config mode, lest they be lost. 
 
+## Monitoring traffic
+```
+monitor traffic interface <interface>
+```
+
 ## Setting the hostname
 ```
 configure
