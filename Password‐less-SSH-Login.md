@@ -1,4 +1,4 @@
-# Generating Keys (Client Side)
+# Generating Keys (Linux Client Side)
 You want to generate your keypair from your client machine and then copy your public key to the server you intend on connecting to. \
 <img width="647" height="385" alt="image" src="https://github.com/user-attachments/assets/b473fabc-31b2-4c90-9954-32b907cbf16d" /> \
 As you can see, we use the command `ssh-keygen` to generate our keypair, select a destination directory and name, and set a password. Now we need to move our public key over to the server. There are a few methods to do this:
@@ -14,6 +14,18 @@ If you don't have a password authentication enabled user available, you can temp
 scp <path to public key> <username>@<remote_host>:<remote host directory>
 ```
 Once you have copied the key over, then you can use that account to copy the key to the password-less account.
+
+# Generating Keys (Windows Client Side (凸ಠ益ಠ)凸)
+[Official Guide](https://dev.to/jajera/configure-ssh-passwordless-login-from-windows-to-linux-1nml)
+Things are very similar to setting up with Linux. Open Powershell Admin and make sure open SSH is installed:
+```
+Get-WindowsCapability -Online | Where-Object Name -like '*OpenSSH.Client*'
+```
+If it isn't present, install it with:
+```
+Add-WindowsCapability -Online -Name OpenSSH.Client~~~~0.0.1.0
+```
+Beyond this, the steps you need to take are identical to Linux.
 
 # Adding Public Key (Server/Host Side)
 Now that we have our public key from the client, we need to copy it to our authorized hosts file.
