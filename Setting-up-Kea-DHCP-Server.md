@@ -1,4 +1,4 @@
-## Installation
+## Installation (Ubuntu)
 [Official Guide](https://documentation.ubuntu.com/server/how-to/networking/install-isc-kea/)
 Install kea with:
 ```
