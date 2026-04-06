@@ -33,4 +33,18 @@ on client:
 go to network settings and set dns server to ad controller ip address
 go to ocmputer properties and join the computer to the domain
 
-I just moved mgmt02 over to lan temp to install wazuh and manually typed in the command cuz im a chud and couldn't install ssh on windows server :'( 
+I just moved mgmt02 over to lan temp to install wazuh and manually typed in the command cuz im a chud and couldn't install ssh on windows server :'( '
+
+# Group Policy Stuff
+on server:
+go to gpo management
+create new gpo
+right click and edit
+go to computer config > prefs > control panel settings > local users and groups > right click new local group 
+action update
+group nameL administrators (built-in) *can select from drop down*
+memebers: ROSE-DOMAIN\rose-adm
+<img width="397" height="455" alt="image" src="https://github.com/user-attachments/assets/95381567-13f3-4b83-b513-a0a20be596b1" />
+
+on client:
+gpupdate /force
