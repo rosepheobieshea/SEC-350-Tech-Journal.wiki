@@ -1,2 +1,2 @@
-Welcome to the SEC-350-Tech-Journal wiki!
+Welcome to the SEC-350-Tech-Journal wiki! \
 ![alt](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZDgyZ3F3eW1xZHQxdnRucWk4aWs1dTBwZDYyMXZrZnMyZm84OHhvaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/T5nP7Nwu5FzMc/giphy.gif)
