@@ -1,5 +1,5 @@
 # wk10 after zeek (current)
-<img width="2321" height="3035" alt="image" src="https://github.com/user-attachments/assets/23e937f7-673d-4c2a-ac4d-bb4923989198" />
+<img width="496" height="644" alt="image" src="https://github.com/user-attachments/assets/23e937f7-673d-4c2a-ac4d-bb4923989198" />
 
 # wk10 (depreciated)
 <img width="496" height="644" alt="image" src="https://github.com/user-attachments/assets/63e2fd4e-1261-44ac-a536-9404e0f28411" />
